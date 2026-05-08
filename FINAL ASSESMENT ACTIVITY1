@@ -1,0 +1,83 @@
+# =========================================
+# FINALS Assignment #1: Operations
+# =========================================
+
+# 1. LIST OPERATIONS
+print("---- List Operations ----")
+
+my_list = ["Apple", "Banana", "Cherry"]
+
+print("Original List:", my_list)
+
+# Add 1 new item
+my_list.append("Date")
+
+# Remove 1 item
+my_list.remove("Banana")
+
+# Sort the list
+my_list.sort()
+
+print("Updated List:", my_list)
+
+
+# =========================================
+# 2. TUPLE OPERATIONS
+# =========================================
+print("\n---- Tuple Operations ----")
+
+my_tuple = (10, 20, 30)
+
+print("Original Tuple:", my_tuple)
+
+print("Attempting to modify the first element...")
+
+try:
+    my_tuple[0] = 99   # Try modifying one element
+except TypeError as e:
+    print("Error:", e)
+    print("Explanation: Tuples are immutable in Python.")
+    print("This means once they are created,")
+    print("their elements cannot be changed, added, or removed.")
+
+
+# =========================================
+# 3. SET OPERATIONS
+# =========================================
+print("\n---- Set Operations ----")
+
+my_set = {1, 2, 3, 4, 5}
+
+print("Original Set:", my_set)
+
+# Add a value
+my_set.add(6)
+
+# Remove a value
+my_set.discard(2)
+
+print("Updated Set:", my_set)
+
+
+# =========================================
+# 4. DICTIONARY OPERATIONS
+# =========================================
+print("\n---- Dictionary Operations ----")
+
+my_dict = {
+    "name": "Alex",
+    "age": 20
+}
+
+print("Original Dictionary:", my_dict)
+
+# Add a new key "grade"
+my_dict["grade"] = "A"
+
+# Update your "age"
+my_dict["age"] = 21
+
+# Print all keys
+print("Dictionary Keys:", my_dict.keys())
+
+print("Updated Dictionary:", my_dict)
